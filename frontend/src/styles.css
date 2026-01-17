@@ -1,0 +1,115 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+}
+
+/* Main card */
+.container {
+  width: 700px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Main heading */
+h1 {
+  text-align: center;
+  color: #0d47a1;
+  margin-bottom: 30px;
+}
+
+/* Section headings */
+h2 {
+  color: #1565c0;
+  margin-bottom: 15px;
+  border-left: 5px solid #1565c0;
+  padding-left: 10px;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+  color: #333;
+}
+
+/* Inputs */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #1565c0;
+  box-shadow: 0 0 5px rgba(21, 101, 192, 0.4);
+}
+
+/* Textarea height */
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Button hover */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Feedback card */
+.feedback-item {
+  background: #f9fbff;
+  border-left: 6px solid #42a5f5;
+  padding: 15px;
+  margin-top: 18px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Feedback text */
+.feedback-item p {
+  margin: 6px 0;
+  color: #333;
+}
+
+/* Status styles */
+.new {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.reviewed {
+  color: #2e7d32;
+  font-weight: bold;
+}
